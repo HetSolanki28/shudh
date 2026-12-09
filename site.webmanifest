@@ -1,0 +1,22 @@
+{
+  "name": "Shudh Dishwash Liquid",
+  "short_name": "Shudh",
+  "description": "Shudh Lemon Dishwash Liquid by Shiv Shakti Traders",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b2e17",
+  "theme_color": "#0b2e17",
+  "icons": [
+    {
+      "src": "images/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
